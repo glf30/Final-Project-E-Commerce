@@ -91,7 +91,7 @@ When an order is placed, the cart that was used should be cleared of all items.
 - Add **pagination** to product listings using `page` and `limit` query parameters.
 - Automatically reduce product stock when an order is placed.
 - Allow customers to leave reviews on products by adding a Review model
-- Integrate JWT as well as bcrypt for customers (make sure to add a password field to the Customer model as well).  Make it so a customer can only view their orders if they have a JWT token
+- Integrate bcrypt for customers.  Make sure to add a password field to the Customer model and then use bcrypt to hash the password.  
 - Deploy your project to Render
 
 ---
