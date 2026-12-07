@@ -10,7 +10,7 @@ You will design and build the backend for **MegaMart**, a simplified e-commerce 
 - Develop clean and modular code with proper error handling
 - Place your projects on GitHub after getting them set up.  Make incremental commits as you progress
   
-This project will focus purely on backend functionality. **Authentication and route protection with JWT are not required for this project.**
+This project will focus purely on backend functionality. 
 
 ---
 
